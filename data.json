@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27",
- "count": 91,
+ "generated": "2026-12-28",
+ "count": 93,
  "items": [
   {
    "platform": "优酷",
@@ -41,7 +41,7 @@
    "type": "视频",
    "form": "比赛+入驻招募",
    "reward": "赛事：200万元现金+300万算力值+2亿流量；TOP20每万有效播放10元（独家+80%、首发72h+20%），赛道专项奖各1万元×6，100个积极参与奖各10万元流量券；导演计划签约后综合收入最高50万元/月、月保底1000/3000元、合集广告分成70%/95%、500万播放爆款奖1万元/1.5万元起",
-   "status": "进行中，投稿2026-11-16至2026-12-27，数据统计至12-31；导演计划2026-12-17发布",
+   "status": "投稿已于2026-12-27截止（2026-12-28巡查确认），数据统计至2026-12-31、评选公示至2027-01-29；AI新星导演计划2026-12-17发布、签约制长期扶持（入口随赛事投稿，站外定向邀约未确认）",
    "eligibility": "不限个人/一人公司/MCN；单集≥1分钟、合集≥2集，带话题#AI全民创作季 #oiioii；导演计划需平台筛选+权属核验+签约",
    "entry": "未确认（快手App内搜索「AI全民创作季」）",
    "source": "http://news.hexun.com/2026-12-17/225437097.html",
@@ -275,6 +275,22 @@
    "ended": false
   },
   {
+   "platform": "OiiOii × 可灵 Kling",
+   "platform_what": "OiiOii是AI动画Agent创作平台",
+   "activity": "「百万奖池，召唤神笔马良」全球动画巅峰赛",
+   "type": "视频",
+   "form": "比赛",
+   "reward": "百万现金奖池，单条最高20万元（按抖音播放等口径分配，细则以活动页为准）",
+   "status": "进行中，2026-12-21启动，投稿截止2027-01-15",
+   "eligibility": "全球创作者；45秒-5分钟完整成片、≥720P，主要画面须用OiiOii内Kling 4.5生成且Oii工程链接占比≥65%，报名后7天内审核",
+   "entry": "https://www.oiioii.tv/campaigns/a26adfd7-5219-4f66-97bf-b3f043be8d4b",
+   "source": "https://www.d-arts.cn/article/article_info/key/MTIxNjU5MzAxODSEuX1mr6y8cw.html",
+   "confidence": "中",
+   "region": "国内/海外",
+   "deadline": "2027-01-15",
+   "ended": false
+  },
+  {
    "platform": "Fortnite (UEFN)",
    "platform_what": "同上",
    "activity": "岛内购买分成（限时 100%）",
@@ -304,6 +320,22 @@
    "confidence": "高",
    "region": "国内/海外",
    "deadline": "2027-02-14",
+   "ended": false
+  },
+  {
+   "platform": "The Sandbox Studio",
+   "platform_what": "Animoca旗下AI原生多人游戏创作/发布平台",
+   "activity": "Studio创作者分成（上线限时100%档）",
+   "type": "游戏",
+   "form": "分成计划+入驻招募",
+   "reward": "2026-12-01至2027-02-28上线期：玩家消费Silicon按100%计佣、US$0.007/Silicon，全创作者共享首US$1,000,000佣金池；之后/池满后内购70%、外观50%（2027-03-01起US$0.005/Silicon）；素材市场100%售价扣10%平台费",
+   "status": "进行中，2026-12-01公开发布，限时档截止2027-02-28 23:59 UTC",
+   "eligibility": "免费使用Studio发布多人游戏；Tipalti打款、满US$100可提现；中国创作者资格/收款未确认",
+   "entry": "https://www.sandbox.game/faq",
+   "source": "https://studio-docs.sandbox.game/~gitbook/embed/page/monetization/silicon-and-creator-earnings",
+   "confidence": "高",
+   "region": "海外",
+   "deadline": "2027-02-28",
    "ended": false
   },
   {
