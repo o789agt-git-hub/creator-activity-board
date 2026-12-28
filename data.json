@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28",
- "count": 93,
+ "generated": "2026-12-29",
+ "count": 97,
  "items": [
   {
    "platform": "优酷",
@@ -51,35 +51,19 @@
    "ended": false
   },
   {
-   "platform": "可灵 Kling",
-   "platform_what": "快手旗下AI视频生成工具",
-   "activity": "Kling 4.5 Preview 动作短片挑战赛",
+   "platform": "StoReel",
+   "platform_what": "AI短剧制作/发行平台，StoReel Canvas为其创作工具",
+   "activity": "Creator Incentive Program 创作者激励计划",
    "type": "视频",
-   "form": "比赛",
-   "reward": "总奖池25,000美元+70万灵感值；金奖1名10,000美元+20万灵感值，银奖3名各5,000美元+10万，铜奖10名各2万灵感值（无现金）",
-   "status": "进行中，2026-12-14启动（12-18/19对外公布），投稿截止2026-12-28，2027-01-12公布",
-   "eligibility": "全球创作者；用Kling 4.5 Preview做高速动作/复杂运镜短片；时长等细则未确认",
-   "entry": "未确认（可灵官网活动页）",
-   "source": "http://kuenai.com/daily/2026-12-20/",
-   "confidence": "中",
+   "form": "入驻招募+分成计划",
+   "reward": "每部被评为premium并正式上线的AI短剧基础激励US$6,000（上线满2个月结算，不看收入）；上线首3个月收入达US$100,000起另有US$3,000及1.5%-5.25%分档无上限收入奖金（满3个月结算）",
+   "status": "进行中，2026-12-02发布（12-04更新），截止未确认（2026-12-29巡查官方页仍在）",
+   "eligibility": "任何人可经Paid Projects表单交试作（剧本/角色/样片），premium评审标准未公开；制作期至少50%须用StoReel Canvas；资格/收款/权利逐项目签约，中国创作者收款未确认",
+   "entry": "https://canvas.storeel.com/en/blog/ai-short-drama-creator-incentive/",
+   "source": "https://canvas.storeel.com/en/blog/ai-short-drama-creator-incentive/",
+   "confidence": "高",
    "region": "国内/海外",
-   "deadline": "2026-12-28",
-   "ended": false
-  },
-  {
-   "platform": "NEXMUSE / AIART",
-   "platform_what": "韩国AI音乐视频大赛，Gamsung Sound参与承办",
-   "activity": "NEXMUSE 2027 全球AI音乐视频大赛",
-   "type": "音乐",
-   "form": "比赛",
-   "reward": "总奖金2100万韩元、32名获奖；成人组大奖1000万韩元、金300万、银100万、铜30万×3、优秀10万×10；学生组大奖200万韩元等；另有专业编曲/正式音源发行/专辑出道机会",
-   "status": "进行中，截止2026-12-28 23:59 KST；2027-01-30颁奖（规则读取2026-11-05，征集2026-09-21起）",
-   "eligibility": "以24位官方MUSE角色之一为主角，创作AI歌曲+2-4分钟MV；成人组19岁及以上、学生组未满19岁；报名费未确认",
-   "entry": "https://www.screenweaver.ai/zh/nexmuse-ai-music-video-contest",
-   "source": "https://www.screenweaver.ai/zh/nexmuse-ai-music-video-contest",
-   "confidence": "中",
-   "region": "国内/海外",
-   "deadline": "2026-12-28",
+   "deadline": "2026-12-29",
    "ended": false
   },
   {
@@ -259,6 +243,22 @@
    "ended": false
   },
   {
+   "platform": "阿里云 × HappyWan",
+   "platform_what": "阿里云与阿里视频生成模型HappyWan，23家AI创作平台同步投稿",
+   "activity": "AI Action 阿里云AI影像创作大赛",
+   "type": "视频",
+   "form": "比赛",
+   "reward": "现金奖金总额120万元（含20万元4K超高清特别奖）；中长片金/银/铜35万/20万/10万元、短片金/银/铜20万/10万/5万元（官方合作平台页口径）；获奖作品2027年2月柏林电影节展映，优酷同步算力补贴、AI专区优先推荐与剧集/电影AI分账优惠（金额未确认）",
+   "status": "进行中，2026-12-20启动，投稿截止2027-01-14 23:59（北京时间），2027-01-21公布",
+   "eligibility": "全球创作者；短片3至<15分钟HappyWan占AI生成时长≥75%，中长片≥15分钟≥55%；作品须2026-12-08后创作、原创版权合规、≥1080P并附创作说明（工具/提示词/工作流）",
+   "entry": "https://www.atlascloud.ai/contests/aliyun",
+   "source": "https://www.atlascloud.ai/contests/aliyun ；报道 https://sz.ifeng.com/c/8z3iwAZgG7A",
+   "confidence": "高",
+   "region": "国内/海外",
+   "deadline": "2027-01-14",
+   "ended": false
+  },
+  {
    "platform": "商汤 Seko × 可灵 Kling",
    "platform_what": "Seko是商汤一站式AI视频创作平台",
    "activity": "开番了！Seko✖️可灵原创动画大赛（Seko分赛场）",
@@ -288,6 +288,22 @@
    "confidence": "中",
    "region": "国内/海外",
    "deadline": "2027-01-15",
+   "ended": false
+  },
+  {
+   "platform": "微博AI",
+   "platform_what": "微博官方AI账号/话题运营",
+   "activity": "#AI再现中国之美# 创意大赛",
+   "type": "视频",
+   "form": "比赛+扶持流量",
+   "reward": "全场大奖3名各20000元（最佳故事演绎/最佳视觉效果/最佳Prompt开源），三赛道共9名各5000元，各赛道每周人气TOP10各200元/人；金橙V带话题发合格AI原创视频享广告共享计划基础分成翻倍，首次投稿20-50元随机激励",
+   "status": "进行中，2026-12-17启动，投稿至2027-01-16截止（2026-12-29巡查，官方帖2026-12-17）",
+   "eligibility": "带#AI再现中国之美#+任一赛道话题发布AI原创视频≥30秒、≥720P，文案≥30字并附提示词或工作流；中国创作者可参加，收款细则未确认",
+   "entry": "未确认（微博内带话题发布）",
+   "source": "https://www.sina.cn/news/detail/5377191586039795.html",
+   "confidence": "中",
+   "region": "国内/海外",
+   "deadline": "2027-01-16",
    "ended": false
   },
   {
@@ -979,6 +995,22 @@
    "ended": false
   },
   {
+   "platform": "HypeReels",
+   "platform_what": "Supercent旗下英文AI微短剧/动画剧集平台，HypeStudio为其制作工具",
+   "activity": "早期创作者100%净收入分成",
+   "type": "视频",
+   "form": "分成计划+入驻招募",
+   "reward": "2027年1月前注册的创作者保留100%净收入、无平台抽成（净收入=总收入-应用商店费-服务器费最高5%-广告费；付款政策还可扣事先披露的单作获客/营销费）；无公开费率卡、提现门槛与创作者收入数据",
+   "status": "进行中，2026-12-14上线，100%档限2027年1月前注册（官方仅写by January 2027，具体截止日未确认；2026-12-29巡查）",
+   "eligibility": "需通过Creator Program审核后才有分成；发布英文AI微短剧/动画剧集；中国创作者资格与收款方式未确认",
+   "entry": "https://supercent.io/hypereels",
+   "source": "https://supercent.io/hypereels",
+   "confidence": "高",
+   "region": "国内/海外",
+   "deadline": null,
+   "ended": false
+  },
+  {
    "platform": "LiblibAI 哩布哩布",
    "platform_what": "AI图像模型社区/一站式AI视觉创作平台",
    "activity": "原创作者收益计划（LibArt模型/工作流/图片模板激励）",
@@ -1440,6 +1472,38 @@
    "confidence": "低",
    "region": "国内/海外",
    "deadline": "2026-12-25",
+   "ended": true
+  },
+  {
+   "platform": "可灵 Kling",
+   "platform_what": "快手旗下AI视频生成工具",
+   "activity": "Kling 4.5 Preview 动作短片挑战赛",
+   "type": "视频",
+   "form": "比赛",
+   "reward": "总奖池25,000美元+70万灵感值；金奖1名10,000美元+20万灵感值，银奖3名各5,000美元+10万，铜奖10名各2万灵感值（无现金）",
+   "status": "已结束，投稿已于2026-12-28截止（2026-12-29巡查），2027-01-12公布",
+   "eligibility": "全球创作者；用Kling 4.5 Preview做高速动作/复杂运镜短片；时长等细则未确认",
+   "entry": "未确认（可灵官网活动页）",
+   "source": "http://kuenai.com/daily/2026-12-20/",
+   "confidence": "中",
+   "region": "国内/海外",
+   "deadline": "2026-12-28",
+   "ended": true
+  },
+  {
+   "platform": "NEXMUSE / AIART",
+   "platform_what": "韩国AI音乐视频大赛，Gamsung Sound参与承办",
+   "activity": "NEXMUSE 2027 全球AI音乐视频大赛",
+   "type": "音乐",
+   "form": "比赛",
+   "reward": "总奖金2100万韩元、32名获奖；成人组大奖1000万韩元、金300万、银100万、铜30万×3、优秀10万×10；学生组大奖200万韩元等；另有专业编曲/正式音源发行/专辑出道机会",
+   "status": "已结束，2026-12-28 23:59 KST截止（2026-12-29巡查）；2027-01-30颁奖（规则读取2026-11-05，征集2026-09-21起）",
+   "eligibility": "以24位官方MUSE角色之一为主角，创作AI歌曲+2-4分钟MV；成人组19岁及以上、学生组未满19岁；报名费未确认",
+   "entry": "https://www.screenweaver.ai/zh/nexmuse-ai-music-video-contest",
+   "source": "https://www.screenweaver.ai/zh/nexmuse-ai-music-video-contest",
+   "confidence": "中",
+   "region": "国内/海外",
+   "deadline": "2026-12-28",
    "ended": true
   },
   {
