@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-29",
- "count": 97,
+ "count": 102,
  "items": [
   {
    "platform": "优酷",
@@ -83,6 +83,22 @@
    "ended": false
   },
   {
+   "platform": "抖音小站 × 蛋仔派对",
+   "platform_what": "抖音互动作品入口联动网易蛋仔派对IP，AI动态/互动作品进推荐流",
+   "activity": "蛋仔百万筑梦计划（首期联动）",
+   "type": "游戏",
+   "form": "比赛+扶持流量",
+   "reward": "三赛道奖池：春节限定10万元（2027-01-15至02-14，单条500播放达瓜分门槛）、另两赛道各5万元（各1000播放门槛），按达标作品数瓜分；每周五13:00活动群登记流量扶持，三赛道共100名额/周，最后登记2027-02-26",
+   "status": "进行中，首投DOU+扶持2026-12-30截止；春节限定赛道2027-01-15至02-14（2026-12-30巡查）",
+   "eligibility": "抖音小站创作者；蛋仔IP主体AI动态内容须超作品有效时长一半；带#蛋仔派对 #蛋仔百万筑梦计划+赛道话题；先申请小站体验资格",
+   "entry": "https://bytedance.larkoffice.com/wiki/FBexwNuE1idwLJkMXKac2fS0nph",
+   "source": "https://zetaknow.com/post/x-2136780039303909401",
+   "confidence": "中",
+   "region": "国内",
+   "deadline": "2026-12-30",
+   "ended": false
+  },
+  {
    "platform": "可灵 Kling",
    "platform_what": "快手旗下AI视频生成工具",
    "activity": "Kling 4.5 Preview 动画挑战赛",
@@ -94,6 +110,38 @@
    "entry": "未确认（可灵官网活动页，搜索未返回该赛直达URL）",
    "source": "https://www.agenthustles.com/h/win-cash-with-an-animated-short-made-with-kling-4-5-preview-in-kling-s-animation-challenge-47-000-closes-30-dec/",
    "confidence": "中",
+   "region": "国内/海外",
+   "deadline": "2026-12-30",
+   "ended": false
+  },
+  {
+   "platform": "Kodex1",
+   "platform_what": "海外AI影视/短剧/音乐平台，2027年1月免费开放",
+   "activity": "Creator Programme 创作者计划（1月启动）",
+   "type": "视频",
+   "form": "分成计划+入驻招募",
+   "reward": "订阅+广告收入的30%进创作者池，按合格播放量分配，不保证具体金额；2027年1月起单条视频须>30次合格播放才计入月度分成",
+   "status": "2026-12-29官方宣布，2027年1月启动，截止未确认（2026-12-30巡查）",
+   "eligibility": "邀请/审核制，先审创作者与作品再批准；中国创作者资格与收款方式未确认",
+   "entry": "https://blog.kodex1.com/kodex1s-new-chapter-free-ai-entertainment-with-creators-in-the-picture/",
+   "source": "https://blog.kodex1.com/kodex1s-new-chapter-free-ai-entertainment-with-creators-in-the-picture/",
+   "confidence": "中",
+   "region": "国内/海外",
+   "deadline": "2026-12-30",
+   "ended": false
+  },
+  {
+   "platform": "中国移动咪咕 Migu GC",
+   "platform_what": "咪咕全场景AI内容创作平台",
+   "activity": "Migu GC优秀创作者计划·首批内容同行者邀约",
+   "type": "视频",
+   "form": "入驻招募+扶持流量",
+   "reward": "作品孵化、平台入驻、流量扶持与优秀创作者培育（具体金额/分成未确认）；赛事选手另有咪咕校招绿通/实习就业扶持",
+   "status": "2026-12-27在中国移动AI+高校创智计划颁奖现场启动，面向高校群体，截止未确认（2026-12-30巡查）",
+   "eligibility": "以高校学生/参赛团队为主，社会创作者能否入驻未确认",
+   "entry": "未确认（报道未给直达入口）",
+   "source": "http://www.zgtmt.com/?p=133831",
+   "confidence": "低",
    "region": "国内/海外",
    "deadline": "2026-12-30",
    "ended": false
@@ -179,6 +227,22 @@
    "ended": false
   },
   {
+   "platform": "FlovaAI × HappyWan × 阿里云",
+   "platform_what": "Flova是AI视频创作平台，HappyWan为阿里视频生成模型",
+   "activity": "AI视频创作大赛",
+   "type": "视频",
+   "form": "比赛",
+   "reward": "全场大奖50万元现金（须达100万有效点赞并通过核验，多条达选取最高）；全场大奖空缺时启动优质作品奖按有效点赞排名（档位在官方海报图中，文字未确认）；前1000名有效投稿各得1000积分+100元以上流量激励，总积分池100万、流量激励至少10万元",
+   "status": "进行中，作品发布2026-12-08至2026-12-31 23:59截止投稿，2027-01-09至01-29公示（官方页2026-12-30巡查）",
+   "eligibility": "成片≥2分钟，画面全部在Flova内生成且经Agent调用HappyWan的画面占成片≥70%，保留项目链接/生成记录；发小红书/抖音/B站带指定话题与声明，链接保持公开6个月；现金按有效点赞评选，付费投流点赞不计",
+   "entry": "https://www.flova.ai/zh-CN/activity/flova-happywan-aliyun-video-creation/",
+   "source": "https://www.flova.ai/zh-CN/activity/flova-happywan-aliyun-video-creation/",
+   "confidence": "高",
+   "region": "国内/海外",
+   "deadline": "2026-12-31",
+   "ended": false
+  },
+  {
    "platform": "即梦AI",
    "platform_what": "字节/剪映旗下AI图片与视频创作平台",
    "activity": "即梦AI创作者成长计划「造梦新章」/锋芒回响（注：现金线为抖音短片，非纯图片）",
@@ -208,6 +272,22 @@
    "confidence": "中",
    "region": "国内/海外",
    "deadline": "2026-12-31",
+   "ended": false
+  },
+  {
+   "platform": "TapTap制造",
+   "platform_what": "TapTap的AI游戏创作/发布工具与社区",
+   "activity": "创作星推官·TapTap制造创作者激励计划第二期",
+   "type": "游戏",
+   "form": "扶持流量+分成计划",
+   "reward": "单篇=保底+赞藏奖励，最高1000元/篇，单人单期最高5000元；保底：小红书曝光≥1000/抖音播放≥1000/B站播放≥500各5元起（税前）",
+   "status": "进行中，内容发布2026-12-18至2027-01-03 23:59截止，数据回传同截止，审核后15个工作日内发放（官方帖2026-12-23更新，2026-12-30巡查）",
+   "eligibility": "所有TapTap用户；在小红书/抖音/B站发带#TapTap制造创作者激励计划的游戏安利或制作教程，原创含真实试玩/制作画面；活动期须在TapTap论坛发帖且支付宝与实名一致",
+   "entry": "https://www.taptap.cn/moment/882690602838264477",
+   "source": "https://www.taptap.cn/moment/882690602838264477",
+   "confidence": "高",
+   "region": "国内",
+   "deadline": "2027-01-03",
    "ended": false
   },
   {
