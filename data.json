@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29",
- "count": 102,
+ "generated": "2026-12-30",
+ "count": 105,
  "items": [
   {
    "platform": "优酷",
@@ -67,50 +67,18 @@
    "ended": false
   },
   {
-   "platform": "抖音小站",
-   "platform_what": "抖音的互动作品入口，小游戏/互动短剧/趣味测试直接进推荐流刷到即玩",
-   "activity": "首期创作者扶持",
-   "type": "游戏",
-   "form": "扶持流量+入驻招募",
-   "reward": "首次投稿申请价值100–5,000元DOU+流量券（不能提现），获赞达30/200/1000/5000再追加一档100–5,000元；号称百万流量扶持",
-   "status": "2026-12-15上线，扶持2026-12-30截止（发布2026-12-15）",
-   "eligibility": "需先填问卷申请体验资格（填抖音UID），分批开通；实名抖音号；竖屏12-15开放、横屏/PC约12-22开放",
-   "entry": "https://creator.douyin.com/doubridge （资格问卷 https://wj.toutiao.com/q/v2/7714997696545046591/tq44Q4V1/414b/#/ ；扶持问卷 https://wj.toutiao.com/q/v2/7718242494895423514/E4D2M689/1d90/ ）",
-   "source": "https://www.aixsolo.com/posts/a5ab6bc5-1e88-48d6-9e8d-6def73345755",
-   "confidence": "中",
-   "region": "国内",
-   "deadline": "2026-12-30",
-   "ended": false
-  },
-  {
    "platform": "抖音小站 × 蛋仔派对",
    "platform_what": "抖音互动作品入口联动网易蛋仔派对IP，AI动态/互动作品进推荐流",
    "activity": "蛋仔百万筑梦计划（首期联动）",
    "type": "游戏",
    "form": "比赛+扶持流量",
    "reward": "三赛道奖池：春节限定10万元（2027-01-15至02-14，单条500播放达瓜分门槛）、另两赛道各5万元（各1000播放门槛），按达标作品数瓜分；每周五13:00活动群登记流量扶持，三赛道共100名额/周，最后登记2027-02-26",
-   "status": "进行中，首投DOU+扶持2026-12-30截止；春节限定赛道2027-01-15至02-14（2026-12-30巡查）",
+   "status": "进行中，首投DOU+扶持已于2026-12-30截止（2026-12-31巡查）；春节限定赛道2027-01-15至02-14",
    "eligibility": "抖音小站创作者；蛋仔IP主体AI动态内容须超作品有效时长一半；带#蛋仔派对 #蛋仔百万筑梦计划+赛道话题；先申请小站体验资格",
    "entry": "https://bytedance.larkoffice.com/wiki/FBexwNuE1idwLJkMXKac2fS0nph",
    "source": "https://zetaknow.com/post/x-2136780039303909401",
    "confidence": "中",
    "region": "国内",
-   "deadline": "2026-12-30",
-   "ended": false
-  },
-  {
-   "platform": "可灵 Kling",
-   "platform_what": "快手旗下AI视频生成工具",
-   "activity": "Kling 4.5 Preview 动画挑战赛",
-   "type": "视频",
-   "form": "比赛",
-   "reward": "总奖池47,000美元+110万灵感值；金奖1名15,000美元+20万灵感值，银奖3名各5,000美元+10万，铜奖10名各500美元+2万，人气奖40名各300美元+1万",
-   "status": "进行中，2026-12-16启动，投稿截止2026-12-30 23:59（北京时间），2027-01-14公布",
-   "eligibility": "全球创作者；主要用Kling 4.5 Preview创作原创动画短片；其余细则未确认",
-   "entry": "未确认（可灵官网活动页，搜索未返回该赛直达URL）",
-   "source": "https://www.agenthustles.com/h/win-cash-with-an-animated-short-made-with-kling-4-5-preview-in-kling-s-animation-challenge-47-000-closes-30-dec/",
-   "confidence": "中",
-   "region": "国内/海外",
    "deadline": "2026-12-30",
    "ended": false
   },
@@ -399,6 +367,22 @@
    "source": "https://creatorxp.gg/guides/uefn-monetization-alternatives",
    "confidence": "中",
    "region": "海外",
+   "deadline": "2027-01-31",
+   "ended": false
+  },
+  {
+   "platform": "中国移动咪咕悦创",
+   "platform_what": "咪咕AI剧创作/发行平台，咪咕悦看为播出端",
+   "activity": "「悦创计划」创作者激励计划招募",
+   "type": "视频",
+   "form": "入驻招募+分成计划+扶持流量",
+   "reward": "单部作品可申请10万算力积分、优秀作品算力不设上限；创作者分成不低于实际收益50%且不设上限，经咪咕悦创制作并上线咪咕悦看另有额外200%分成激励；开放4万余部网文/剧本IP与200余部人物场景资产；剧链广场保底+分成，保底最高1200元/分钟；31省移动渠道推荐与全网发行支持",
+   "status": "进行中，招募至2027-01-31截止（报道2026-12-25前后，2026-12-31巡查）",
+   "eligibility": "个人/团队/工作室/制作公司均可，个人无需机构背书；须每月不少于1部制作能力、近6个月上线过完整连续剧情AI剧、具备剧本创作能力；材料审核+合作洽谈+试稿+签约",
+   "entry": "未确认（电脑端登录咪咕文学网/咪咕悦创平台点头图banner，报道未给直达URL）",
+   "source": "https://www.beinet.net.cn/jjyw/cyfz/202612/t14476272.html",
+   "confidence": "中",
+   "region": "国内/海外",
    "deadline": "2027-01-31",
    "ended": false
   },
@@ -1091,6 +1075,22 @@
    "ended": false
   },
   {
+   "platform": "OpenStudio",
+   "platform_what": "海外AI影视/短剧/虚拟角色发行平台",
+   "activity": "Founding Creator 创始创作者招募+分成（2027年1月变现开启）",
+   "type": "视频",
+   "form": "入驻招募+分成计划",
+   "reward": "订阅收入分成50%（自己带来的付费订阅者全平台观看都计）、付费点播60%、粉丝徽章70%；无独家要求、无前期费用；创始创作者标识与编辑精选考虑",
+   "status": "进行中，官方页2026-12-31巡查仍在招募；变现2027年1月开启（beta后分批上线），招募截止未确认",
+   "eligibility": "AI创作者，发布AI电影/Flicks/剧集/虚拟角色；提交代表作链接审核，中国创作者资格与收款方式未确认",
+   "entry": "https://openstudio.tv/creators",
+   "source": "https://openstudio.tv/creators",
+   "confidence": "高",
+   "region": "国内/海外",
+   "deadline": null,
+   "ended": false
+  },
+  {
    "platform": "LiblibAI 哩布哩布",
    "platform_what": "AI图像模型社区/一站式AI视觉创作平台",
    "activity": "原创作者收益计划（LibArt模型/工作流/图片模板激励）",
@@ -1443,6 +1443,22 @@
    "ended": false
   },
   {
+   "platform": "阿里云Meoo秒悟",
+   "platform_what": "阿里AI应用开发平台，一句话生成应用/小工具",
+   "activity": "超级创作者激励计划",
+   "type": "工具",
+   "form": "入驻招募+扶持流量",
+   "reward": "入选送1个月Meoo Max会员个人版（20万订阅积分+每日登录2000积分，月最高26万积分，每人限领一次，含独立域名/去水印/导出源码）；专人指导项目导入；优秀作品官方渠道推广",
+   "status": "进行中，2026-12-28前后官宣（第三方报道，2026-12-31巡查），申请截止未确认；审核通常7个工作日",
+   "eligibility": "OPC/独立开发者/AI应用创作者，凭已有原创作品申请：有真实用户/有商业收入/持续更新三选一，未商业化作品亦可（附链接+简介+进展综合评估）",
+   "entry": "未确认（官方公众号活动页「申请加入激励计划」，报道未给直达URL）",
+   "source": "https://www.zhikujie.net/archives/620",
+   "confidence": "2026-12-31",
+   "region": "国内/海外",
+   "deadline": null,
+   "ended": false
+  },
+  {
    "platform": "TapTap小游戏",
    "platform_what": "TapTap即点即玩小游戏",
    "activity": "聚光灯小游戏征集（首期）",
@@ -1584,6 +1600,38 @@
    "confidence": "中",
    "region": "国内/海外",
    "deadline": "2026-12-28",
+   "ended": true
+  },
+  {
+   "platform": "抖音小站",
+   "platform_what": "抖音的互动作品入口，小游戏/互动短剧/趣味测试直接进推荐流刷到即玩",
+   "activity": "首期创作者扶持",
+   "type": "游戏",
+   "form": "扶持流量+入驻招募",
+   "reward": "首次投稿申请价值100–5,000元DOU+流量券（不能提现），获赞达30/200/1000/5000再追加一档100–5,000元；号称百万流量扶持",
+   "status": "已结束：2026-12-15上线，首期扶持已于2026-12-30截止（2026-12-31巡查；发布2026-12-15）",
+   "eligibility": "需先填问卷申请体验资格（填抖音UID），分批开通；实名抖音号；竖屏12-15开放、横屏/PC约12-22开放",
+   "entry": "https://creator.douyin.com/doubridge （资格问卷 https://wj.toutiao.com/q/v2/7714997696545046591/tq44Q4V1/414b/#/ ；扶持问卷 https://wj.toutiao.com/q/v2/7718242494895423514/E4D2M689/1d90/ ）",
+   "source": "https://www.aixsolo.com/posts/a5ab6bc5-1e88-48d6-9e8d-6def73345755",
+   "confidence": "中",
+   "region": "国内",
+   "deadline": "2026-12-30",
+   "ended": true
+  },
+  {
+   "platform": "可灵 Kling",
+   "platform_what": "快手旗下AI视频生成工具",
+   "activity": "Kling 4.5 Preview 动画挑战赛",
+   "type": "视频",
+   "form": "比赛",
+   "reward": "总奖池47,000美元+110万灵感值；金奖1名15,000美元+20万灵感值，银奖3名各5,000美元+10万，铜奖10名各500美元+2万，人气奖40名各300美元+1万",
+   "status": "已结束，投稿已于2026-12-30 23:59截止（2026-12-31巡查），2027-01-14公布",
+   "eligibility": "全球创作者；主要用Kling 4.5 Preview创作原创动画短片；其余细则未确认",
+   "entry": "未确认（可灵官网活动页，搜索未返回该赛直达URL）",
+   "source": "https://www.agenthustles.com/h/win-cash-with-an-animated-short-made-with-kling-4-5-preview-in-kling-s-animation-challenge-47-000-closes-30-dec/",
+   "confidence": "中",
+   "region": "国内/海外",
+   "deadline": "2026-12-30",
    "ended": true
   },
   {
